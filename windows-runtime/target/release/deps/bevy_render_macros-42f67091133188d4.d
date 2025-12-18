@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\windows-runtime\target\release\deps\bevy_render_macros-42f67091133188d4.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\as_bind_group.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\extract_component.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\extract_resource.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\windows-runtime\target\release\deps\bevy_render_macros-42f67091133188d4.dll: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\as_bind_group.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\extract_component.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\extract_resource.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\as_bind_group.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\extract_component.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_render_macros-0.14.2\src\extract_resource.rs:

@@ -1,0 +1,30 @@
+# Rust build artifacts
+/target/
+/wasm-runtime/target/
+Cargo.lock
+
+# Templates (large binary files - download separately or use Git LFS)
+/templates/windows-runtime.exe
+/templates/linux-runtime
+/templates/web-runtime/*.wasm
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# User project files
+projects/
+exports/
+*.scene.backup

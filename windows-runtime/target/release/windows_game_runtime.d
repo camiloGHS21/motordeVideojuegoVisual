@@ -1,0 +1,1 @@
+C:\Users\Admin\Desktop\editor\ de\ videojuego\ 2d\ y\ 3d\motordeVideojuegoVisual\windows-runtime\target\release\windows_game_runtime.exe: C:\Users\Admin\Desktop\editor\ de\ videojuego\ 2d\ y\ 3d\motordeVideojuegoVisual\windows-runtime\src\main.rs

@@ -1,0 +1,50 @@
+[package]
+name = "motordeVideojuegoVisual"
+version = "0.1.0"
+edition = "2021"
+
+# Binary definitions
+[[bin]]
+name = "motordeVideojuegoVisual"
+path = "src/main.rs"
+
+[[bin]]
+name = "runtime"
+path = "src/bin/runtime.rs"
+
+[[bin]]
+name = "wasm_runtime"
+path = "src/bin/wasm_runtime.rs"
+
+[dependencies]
+bevy = { version = "=0.14.0", features = ["jpeg", "png", "tga", "bmp"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+bevy_rapier3d = "0.27"
+bevy_rapier2d = "0.27"
+rand = "0.8"
+byteorder = "1.5"
+anyhow = "1.0"
+# Force ahash 0.8.11 to use getrandom 0.2 (0.8.12 uses 0.3 which has WASM issues)
+ahash = "=0.8.11"
+# Force uuid to 1.10 max to use getrandom 0.2 (1.11+ uses 0.3)
+uuid = { version = ">=1.0, <1.11", features = ["v4"] }
+
+# Desktop-only dependencies (editor needs these)
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+bevy_egui = "0.28"
+bevy_mod_picking = "0.20"
+rfd = "0.16.0"
+ron = "0.12.0"
+bevy_obj = "0.14"
+image = "0.25"
+rustpython-vm = { version = "0.3.0", default-features = false, features = ["compiler", "parser"] }
+rustpython-compiler = "0.3.0"
+getrandom = "0.2"
+
+# WASM-specific dependencies
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+getrandom = { version = "0.2", features = ["js"] }
+wasm-bindgen = "0.2"
+console_error_panic_hook = "0.1"
+web-sys = { version = "0.3", features = ["console"] }

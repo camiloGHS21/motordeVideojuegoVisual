@@ -1,0 +1,44 @@
+{
+  "name": "Cube4",
+  "id": "prefab_2",
+  "description": "",
+  "icon_path": "assets/icons/game_engine_logo.png",
+  "entities": [
+    {
+      "name": "Cube",
+      "is_root": true,
+      "parent_index": null,
+      "components": {
+        "position": [
+          0.0,
+          0.5,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mesh_type": "Cube",
+        "material_color": [
+          0.8,
+          0.7,
+          0.6,
+          1.0
+        ],
+        "sprite_color": null,
+        "sprite_size": null,
+        "point_light": null,
+        "rigidbody_3d": null,
+        "collider_3d": null,
+        "script_id": null
+      }
+    }
+  ]
+}

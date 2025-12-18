@@ -1,0 +1,185 @@
+{
+  "name": "ui_scene.ui.json",
+  "elements": [
+    {
+      "id": 1,
+      "name": "Button_1",
+      "element_type": "Button",
+      "x": -80.0,
+      "y": -50.0,
+      "width": 120.0,
+      "height": 40.0,
+      "rotation": 0.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "bg_color": [
+        0.2,
+        0.2,
+        0.25,
+        1.0
+      ],
+      "text_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_color": [
+        0.4,
+        0.4,
+        0.45,
+        1.0
+      ],
+      "border_width": 0.0,
+      "corner_radius": 4.0,
+      "opacity": 1.0,
+      "text": "Button",
+      "font_size": 14.0,
+      "text_align": "Center",
+      "on_click": "",
+      "on_hover": "",
+      "on_focus": "",
+      "visible": true,
+      "z_order": 0,
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 100.0,
+      "image_path": "",
+      "placeholder": "Enter text...",
+      "max_length": 100,
+      "checked": false,
+      "hover_color": [
+        0.3,
+        0.3,
+        0.35,
+        1.0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Checkbox_2",
+      "element_type": "Checkbox",
+      "x": 150.0,
+      "y": -30.0,
+      "width": 120.0,
+      "height": 24.0,
+      "rotation": 0.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "bg_color": [
+        0.2,
+        0.2,
+        0.25,
+        1.0
+      ],
+      "text_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_color": [
+        0.4,
+        0.4,
+        0.45,
+        1.0
+      ],
+      "border_width": 0.0,
+      "corner_radius": 4.0,
+      "opacity": 1.0,
+      "text": "Checkbox",
+      "font_size": 14.0,
+      "text_align": "Center",
+      "on_click": "",
+      "on_hover": "",
+      "on_focus": "",
+      "visible": true,
+      "z_order": 0,
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 100.0,
+      "image_path": "",
+      "placeholder": "Enter text...",
+      "max_length": 100,
+      "checked": false,
+      "hover_color": [
+        0.3,
+        0.3,
+        0.35,
+        1.0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Label_3",
+      "element_type": "Label",
+      "x": -90.0,
+      "y": -190.0,
+      "width": 100.0,
+      "height": 30.0,
+      "rotation": 0.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "bg_color": [
+        0.2,
+        0.2,
+        0.25,
+        1.0
+      ],
+      "text_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_color": [
+        0.4,
+        0.4,
+        0.45,
+        1.0
+      ],
+      "border_width": 0.0,
+      "corner_radius": 4.0,
+      "opacity": 1.0,
+      "text": "juego",
+      "font_size": 14.0,
+      "text_align": "Center",
+      "on_click": "",
+      "on_hover": "",
+      "on_focus": "",
+      "visible": true,
+      "z_order": 0,
+      "value": 0.0,
+      "min_value": 0.0,
+      "max_value": 100.0,
+      "image_path": "",
+      "placeholder": "Enter text...",
+      "max_length": 100,
+      "checked": false,
+      "hover_color": [
+        0.3,
+        0.3,
+        0.35,
+        1.0
+      ]
+    }
+  ]
+}

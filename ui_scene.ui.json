@@ -1,0 +1,99 @@
+{
+  "name": "ui_scene.ui.json",
+  "elements": [
+    {
+      "id": 1,
+      "name": "Button_1",
+      "element_type": "Button",
+      "x": 60.0,
+      "y": -40.0,
+      "width": 148.0,
+      "height": 34.399994,
+      "rotation": 0.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "bg_color": [
+        0.2,
+        0.2,
+        0.25,
+        1.0
+      ],
+      "text_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_color": [
+        0.4,
+        0.4,
+        0.45,
+        1.0
+      ],
+      "border_width": 0.0,
+      "corner_radius": 4.0,
+      "opacity": 1.0,
+      "text": "enviar",
+      "font_size": 19.0,
+      "text_align": "Center",
+      "on_click": "",
+      "on_hover": "",
+      "on_focus": "",
+      "visible": true,
+      "z_order": 292
+    },
+    {
+      "id": 2,
+      "name": "Panel_2",
+      "element_type": "Panel",
+      "x": 60.0,
+      "y": 70.0,
+      "width": 200.0,
+      "height": 150.0,
+      "rotation": 0.0,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "bg_color": [
+        0.2,
+        0.2,
+        0.25,
+        1.0
+      ],
+      "text_color": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "border_color": [
+        0.4,
+        0.4,
+        0.45,
+        1.0
+      ],
+      "border_width": 0.0,
+      "corner_radius": 4.0,
+      "opacity": 1.0,
+      "text": "",
+      "font_size": 14.0,
+      "text_align": "Center",
+      "on_click": "",
+      "on_hover": "",
+      "on_focus": "",
+      "visible": false,
+      "z_order": -4
+    }
+  ]
+}

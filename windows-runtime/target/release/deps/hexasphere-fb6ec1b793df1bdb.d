@@ -1,0 +1,10 @@
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\windows-runtime\target\release\deps\hexasphere-fb6ec1b793df1bdb.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\windows-runtime\target\release\deps\libhexasphere-fb6ec1b793df1bdb.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\windows-runtime\target\release\deps\libhexasphere-fb6ec1b793df1bdb.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs:
