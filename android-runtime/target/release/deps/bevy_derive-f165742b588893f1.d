@@ -1,0 +1,9 @@
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\release\deps\bevy_derive-f165742b588893f1.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\app_plugin.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\bevy_main.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\derefs.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\enum_variant_meta.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\release\deps\bevy_derive-f165742b588893f1.dll: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\app_plugin.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\bevy_main.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\derefs.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\enum_variant_meta.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\app_plugin.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\bevy_main.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\derefs.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_derive-0.14.2\src\enum_variant_meta.rs:

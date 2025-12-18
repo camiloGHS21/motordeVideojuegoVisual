@@ -1,0 +1,31 @@
+[package]
+name = "android_game_runtime"
+version = "0.1.0"
+edition = "2021"
+description = "Android game runtime for Visual Game Engine"
+
+# Required for Android
+[lib]
+crate-type = ["cdylib"]
+name = "android_game_runtime"
+
+[dependencies]
+bevy = { version = "0.14", features = [
+    "android_shared_stdcxx"
+] }
+bevy_rapier2d = { version = "0.27", default-features = false, features = ["dim2"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ahash = "=0.8.11"
+uuid = { version = ">=1.0, <1.11", features = ["v4"] }
+# Android logging
+log = "0.4"
+android_logger = "0.13"
+
+# Size optimization
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

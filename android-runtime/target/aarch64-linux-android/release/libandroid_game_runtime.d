@@ -1,0 +1,1 @@
+C:\Users\Admin\Desktop\editor\ de\ videojuego\ 2d\ y\ 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\libandroid_game_runtime.so: C:\Users\Admin\Desktop\editor\ de\ videojuego\ 2d\ y\ 3d\motordeVideojuegoVisual\android-runtime\src\lib.rs

@@ -1,0 +1,10 @@
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\bevy_gilrs-216a78c90dda74b7.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\converter.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\gilrs_system.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\rumble.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libbevy_gilrs-216a78c90dda74b7.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\converter.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\gilrs_system.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\rumble.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libbevy_gilrs-216a78c90dda74b7.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\converter.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\gilrs_system.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\rumble.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\converter.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\gilrs_system.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bevy_gilrs-0.14.2\src\rumble.rs:

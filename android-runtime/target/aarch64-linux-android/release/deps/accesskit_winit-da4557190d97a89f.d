@@ -1,0 +1,9 @@
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\accesskit_winit-da4557190d97a89f.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\null.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libaccesskit_winit-da4557190d97a89f.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\null.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libaccesskit_winit-da4557190d97a89f.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\null.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\mod.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\accesskit_winit-0.20.4\src\platform_impl\null.rs:

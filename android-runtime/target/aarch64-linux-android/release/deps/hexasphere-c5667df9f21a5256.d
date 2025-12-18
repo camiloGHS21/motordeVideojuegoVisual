@@ -1,0 +1,10 @@
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\hexasphere-c5667df9f21a5256.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libhexasphere-c5667df9f21a5256.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libhexasphere-c5667df9f21a5256.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\interpolation.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\shapes.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\hexasphere-12.0.0\src\slice.rs:

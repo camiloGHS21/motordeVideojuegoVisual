@@ -1,0 +1,10 @@
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\radsort-a78e479d7deb25e0.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\double_buffer.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\scalar.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\sort.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libradsort-a78e479d7deb25e0.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\double_buffer.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\scalar.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\sort.rs
+
+C:\Users\Admin\Desktop\editor de videojuego 2d y 3d\motordeVideojuegoVisual\android-runtime\target\aarch64-linux-android\release\deps\libradsort-a78e479d7deb25e0.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\double_buffer.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\scalar.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\sort.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\double_buffer.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\scalar.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\radsort-0.1.1\src\sort.rs:

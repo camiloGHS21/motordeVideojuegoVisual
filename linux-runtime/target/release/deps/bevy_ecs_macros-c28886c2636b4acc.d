@@ -1,0 +1,10 @@
+/target/release/deps/bevy_ecs_macros-c28886c2636b4acc.d: /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/lib.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/component.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/query_data.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/query_filter.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/states.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/world_query.rs
+
+/target/release/deps/libbevy_ecs_macros-c28886c2636b4acc.so: /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/lib.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/component.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/query_data.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/query_filter.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/states.rs /mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/world_query.rs
+
+/mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/lib.rs:
+/mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/component.rs:
+/mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/query_data.rs:
+/mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/query_filter.rs:
+/mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/states.rs:
+/mnt/c/Users/Admin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bevy_ecs_macros-0.14.2/src/world_query.rs:
